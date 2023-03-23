@@ -1,0 +1,126 @@
+# note: this file can and should be copied to any repo's trying to use cspell
+# unfortunately, cspell only supports local imports and not HTTP imports
+$schema: https://raw.githubusercontent.com/streetsidesoftware/cspell/main/cspell.schema.json
+version: "0.2"
+language: en
+useGitignore: true
+ignorePaths:
+  - './.cspell-ignore'
+  - node_modules
+  - .venv
+  - venv
+  - "*.pdf"
+  - "*.docx"
+dictionaryDefinitions:
+  - name: project-words
+    path: ./.cspell-ignore
+    addWords: true
+dictionaries:
+  - 'project-words'
+  # cspell provided dictionaries
+  - typescript
+  - node
+  - go
+  - python
+  - powershell
+  - html
+  - css
+  - cpp
+  - bash
+  - fonts
+  - filetypes
+  - npm
+  - softwareTerms
+words:
+  # C2Games Names
+  - hackathon
+  - cnyhackathon
+  - ncae
+  - NCAE
+  - ncaecybergames
+  - c2
+  - c2games
+  - cybergames
+  # Regional Lead & School Names
+  - Kostka
+  - Kinnon
+  - Goel
+  - SanJay
+  - Nunito
+  - Kennesaw
+  - clemson
+  - okstate
+  - ga
+  - stony
+  - osu
+  - ou
+  - jhu
+  - ncsu
+  - Sanjay
+  - Muschalek
+  - Vianes
+  - Amey
+  # Misc. Common Terms
+  - allowfullscreen
+  - auths
+  - auths
+  - autoplay
+  - creds
+  - creds
+  - entrypoint
+  - entrypoint
+  - fortawesome
+  - golint
+  - golint
+  - govulncheck
+  - hackathons
+  - hackathons
+  - iframe
+  - inlinehilite
+  - kaniko
+  - kaniko
+  - keycloak
+  - keyof
+  - libbz
+  - markdownlint
+  - markdownlint
+  - mkdir
+  - mkdir
+  - mkdocs
+  - mouseenter
+  - mouseleave
+  - netcat
+  - netplan
+  - nowrap
+  - nowrap
+  - nproc
+  - passwordless
+  - popperjs
+  - pycache
+  - pyenv
+  - pygments
+  - pymdownx
+  - pyver
+  - readline
+  - relpath
+  - rgba
+  - semibold
+  - shellcheck
+  - squidfunk
+  - subproject
+  - superfences
+  - sveltejs
+  - sveltekit
+  - tablesort
+  - tailwindcss
+  - tasklist
+  - tbody
+  - thead
+  - tmknom
+  - twemoji
+  - typeof
+  - VITE
+  - vuln
+  - vulncheck
+ignoreWords: []
+import: []
