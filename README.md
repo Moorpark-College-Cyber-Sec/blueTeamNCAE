@@ -39,3 +39,31 @@ reach out to a member of our staff for other options of disclosure.
 * Resources:
   * https://github.com/WGU-CCDC/Blue-Team-Tools
   * https://github.com/Eratik-Automatik/NCAE
+
+### Wilmington University
+
+* Participant(s)/Author(s): Undefined
+* Competition: 2023 NCAE CyberGames Northeast 2 (March 11th)
+* Resources:
+  * https://github.com/Cyberwildcats/NCAE-prep-repo
+
+### University of South Florida
+
+* Participant(s)/Author(s): Undefined
+* Competition: 2022 NCAE CyberGames
+* Resources:
+  * https://github.com/gengarth/NCAE-write-up
+
+### University of Central Florida
+
+* Participant(s)/Author(s): Undefined
+* Competition: 2023 NCAE CyberGames Southeast 2 (April 1st)
+* Resources:
+  * https://github.com/orgs/HackUCF/repositories
+
+### University of Florida
+
+* Participant(s)/Author(s): Undefined
+* Competition: 2023 NCAE CyberGames Southeast 2 (April 1st)
+* Resources:
+  * https://github.com/ufsitblue/ufsitblue.github.io
