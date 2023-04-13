@@ -1,0 +1,10 @@
+---
+include:
+  - project: c2-games/infrastructure/gitlab-ci
+    ref: main
+    file:
+      - "/baseline.yml"
+      - "/linting/markdown.yml"
+      - "/linting/spelling.yml"
+      - "/linting/yaml.yml"
+...
