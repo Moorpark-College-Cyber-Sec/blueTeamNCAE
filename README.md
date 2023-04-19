@@ -25,6 +25,15 @@ reach out to a member of our staff for other options of disclosure.
 
 ## Current Contributions
 
+### California State Polytechnic University, Pomona
+
+* Participant(s)/Author(s): Gerardo Solis
+* Competition: 2023 NCAE CyberGames Finals (April 22nd)
+* Resources:
+  * https://github.com/Sol-Gerardo/CPP-NCAE-Cyber-Competition
+  * https://github.com/Sol-Gerardo/CPP-NCAE-Cyber-Competition/tree/Bill's-notes
+  * https://github.com/Sol-Gerardo/CPP-NCAE-Cyber-Competition/tree/Jerry's-Notes
+
 ### Syracuse University
 
 * Participant(s)/Author(s): Jay Patel
