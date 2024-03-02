@@ -25,6 +25,18 @@ reach out to a member of our staff for other options of disclosure.
 
 ## Current Contributions
 
+### Moraine Valley Community College
+
+* Participant(s)/Author(s): Damien Santiago
+* Competition: 2024 NCAE CyberGames Regionals (Midwest 2 - March 2nd)
+* Resources: https://github.com/SYNT4X1/Bluekit
+
+### University of South Florida
+
+* Participant(s)/Author(s): undefined
+* Competition: 2024 NCAE CyberGames Regionals (South East - February 24th)
+* Resources: https://github.com/gerbsec/cyberherd-scripts
+
 ### California State Polytechnic University, Pomona
 
 * Participant(s)/Author(s): Gerardo Solis
