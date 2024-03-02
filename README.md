@@ -25,66 +25,65 @@ reach out to a member of our staff for other options of disclosure.
 
 ## Current Contributions
 
-### Moraine Valley Community College
-
-* Participant(s)/Author(s): Damien Santiago
-* Competition: 2024 NCAE CyberGames Regionals (Midwest 2 - March 2nd)
-* Resources: https://github.com/SYNT4X1/Bluekit
-
-### University of South Florida
-
-* Participant(s)/Author(s): undefined
-* Competition: 2024 NCAE CyberGames Regionals (South East - February 24th)
-* Resources: https://github.com/gerbsec/cyberherd-scripts
-
 ### California State Polytechnic University, Pomona
 
-* Participant(s)/Author(s): Gerardo Solis
 * Competition: 2023 NCAE CyberGames Finals (April 22nd)
-* Resources:
-  * https://github.com/Sol-Gerardo/CPP-NCAE-Cyber-Competition
-  * https://github.com/Sol-Gerardo/CPP-NCAE-Cyber-Competition/tree/Bill's-notes
-  * https://github.com/Sol-Gerardo/CPP-NCAE-Cyber-Competition/tree/Jerry's-Notes
+  * Participant(s)/Author(s): Gerardo Solis
+  * Resources:
+    * https://github.com/Sol-Gerardo/CPP-NCAE-Cyber-Competition
+    * https://github.com/Sol-Gerardo/CPP-NCAE-Cyber-Competition/tree/Bill's-notes
+    * https://github.com/Sol-Gerardo/CPP-NCAE-Cyber-Competition/tree/Jerry's-Notes
+
+### Moraine Valley Community College
+
+* Competition: 2024 NCAE CyberGames Regionals (Midwest 2 - March 2nd)
+  * Participant(s)/Author(s): Damien Santiago
+  * Resources:
+    * https://github.com/SYNT4X1/Bluekit
 
 ### Syracuse University
 
-* Participant(s)/Author(s): Jay Patel
 * Competition: 2023 NCAE CyberGames Northeast 2 (March 11th)
-* Resources:
-  * [inotify-script-watch.sh](resources/syracuse-university/inotify-script-watch.sh)
+  * Participant(s)/Author(s): Jay Patel
+  * Resources:
+    * [inotify-script-watch.sh](resources/syracuse-university/inotify-script-watch.sh)
 
 ### Western Governor's University
 
-* Participant(s)/Author(s): Undefined
 * Competition: 2023 NCAE CyberGames Northwest 2 (March 25th)
-* Resources:
-  * https://github.com/WGU-CCDC/Blue-Team-Tools
-  * https://github.com/Eratik-Automatik/NCAE
+  * Participant(s)/Author(s): Undefined
+  * Resources:
+    * https://github.com/WGU-CCDC/Blue-Team-Tools
+    * https://github.com/Eratik-Automatik/NCAE
 
 ### Wilmington University
 
-* Participant(s)/Author(s): Undefined
 * Competition: 2023 NCAE CyberGames Northeast 2 (March 11th)
-* Resources:
-  * https://github.com/Cyberwildcats/NCAE-prep-repo
+  * Participant(s)/Author(s): Undefined
+  * Resources:
+    * https://github.com/Cyberwildcats/NCAE-prep-repo
 
 ### University of South Florida
 
-* Participant(s)/Author(s): Undefined
+* Competition: 2024 NCAE CyberGames Regionals (South East - February 24th)
+  * Participant(s)/Author(s): undefined
+  * Resources:
+    * https://github.com/gerbsec/cyberherd-scripts
 * Competition: 2022 NCAE CyberGames
-* Resources:
-  * https://github.com/gengarth/NCAE-write-up
+  * Participant(s)/Author(s): Undefined
+  * Resources:
+    * https://github.com/gengarth/NCAE-write-up
 
 ### University of Central Florida
 
-* Participant(s)/Author(s): Undefined
 * Competition: 2023 NCAE CyberGames Southeast 2 (April 1st)
-* Resources:
-  * https://github.com/orgs/HackUCF/repositories
+  * Participant(s)/Author(s): Undefined
+  * Resources:
+    * https://github.com/orgs/HackUCF/repositories
 
 ### University of Florida
 
-* Participant(s)/Author(s): Undefined
 * Competition: 2023 NCAE CyberGames Southeast 2 (April 1st)
-* Resources:
-  * https://github.com/ufsitblue/ufsitblue.github.io
+  * Participant(s)/Author(s): Undefined
+  * Resources:
+    * https://github.com/ufsitblue/ufsitblue.github.io
