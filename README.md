@@ -41,6 +41,13 @@ reach out to a member of our staff for other options of disclosure.
   * Resources:
     * https://github.com/SYNT4X1/Bluekit
 
+### New Jersey Institute of Technology
+
+* Competition: 2024 NCAE CyberGames Regionals (Northeast 2 - March 9th)
+  * Participant(s)/Author(s): Alfred Simpson, Michael Sluka, Daniel Marriello, Noah Jacobson
+  * Resources:
+    * https://github.com/NJITICC/NCAE_CyberGames_Prep
+
 ### Syracuse University
 
 * Competition: 2023 NCAE CyberGames Northeast 2 (March 11th)
