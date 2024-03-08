@@ -90,7 +90,7 @@ reach out to a member of our staff for other options of disclosure.
 
 ### University of Florida
 
-* 2024 NCAE CyberGames Regionals (Southeast 2 - March 9th)
+* Competition: 2024 NCAE CyberGames Regionals (Southeast 2 - March 9th)
   * Participants/Authors: Team15 - University of Florida
   * Resources:
     * https://github.com/ufsitblue/ufsitblue.github.io/blob/main/ncae/ncae_vids_notes.md
