@@ -99,3 +99,10 @@ reach out to a member of our staff for other options of disclosure.
   * Participant(s)/Author(s): Undefined
   * Resources:
     * https://github.com/ufsitblue/ufsitblue.github.io
+
+### California State University, San Bernardino
+
+* Competition: 2024 NCAE CyberGames Regionals (Southwest 2 - March 16th)
+  * Participant(s)/Author(s): Nate Cano, Yazan Temraz
+  * Resources:
+    * https://github.com/skitpack/NCAE-CSUSB-2024
