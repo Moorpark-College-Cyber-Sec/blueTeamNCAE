@@ -106,3 +106,10 @@ reach out to a member of our staff for other options of disclosure.
   * Participant(s)/Author(s): Nate Cano, Yazan Temraz
   * Resources:
     * https://github.com/skitpack/NCAE-CSUSB-2024
+
+### University of North Florida
+
+* Competition: 2024 NCAE CyberGames Regionals (East Overflow - March 23rd)
+  * Participant(s)/Author(s): Edgar Quinones
+  * Resources:
+    * https://gitlab.com/unfncae1/UNF-NCAE-Resources
