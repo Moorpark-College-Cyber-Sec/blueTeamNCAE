@@ -27,6 +27,11 @@ reach out to a member of our staff for other options of disclosure.
 
 ### California State Polytechnic University, Pomona
 
+* Competition: 2024 NCAE CyberGames Regionals (West Overflow - March 23rd)
+  * Participant(s)/Author(s): Ryan Miller, Joseph Shin, Alexander Chacon
+  * Resources:
+    * https://github.com/RedLeafe/Scripts
+
 * Competition: 2023 NCAE CyberGames Finals (April 22nd)
   * Participant(s)/Author(s): Gerardo Solis
   * Resources:
