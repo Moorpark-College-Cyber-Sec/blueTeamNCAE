@@ -104,7 +104,7 @@ reach out to a member of our staff for other options of disclosure.
   * Participant(s)/Author(s): Undefined
   * Resources:
     * https://github.com/ufsitblue/ufsitblue.github.io
-    
+
 ### University of West Florida
 
 * Competition: 2024 NCAE CyberGames Invitational
