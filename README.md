@@ -105,6 +105,13 @@ reach out to a member of our staff for other options of disclosure.
   * Resources:
     * https://github.com/ufsitblue/ufsitblue.github.io
 
+### University of West Florida
+
+* Competition: 2024 NCAE CyberGames Invitational
+  * Participants/Authors: Caleb Metz, UWF
+  * Resources:
+    * https://github.com/TeakKey7/UWF-NCAE-INV24
+
 ### California State University, San Bernardino
 
 * Competition: 2024 NCAE CyberGames Regionals (Southwest 2 - March 16th)
