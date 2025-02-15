@@ -114,7 +114,7 @@ reach out to a member of our staff for other options of disclosure.
 
 ### California State University, San Bernardino
 
-* Competition: 2024 NCAE CyberGames Regionals (Southwest 2 - March 16th)
+* Competition: 2025 NCAE CyberGames Regionals (Southwest 1 - Feburary 22nd)
   * Participant(s)/Author(s): Nate Cano, Yazan Temraz
   * Resources:
     * https://github.com/CSUSB-CISO/csusb-ncae
