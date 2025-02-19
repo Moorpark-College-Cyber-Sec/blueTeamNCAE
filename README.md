@@ -118,6 +118,10 @@ reach out to a member of our staff for other options of disclosure.
   * Participant(s)/Author(s): Nate Cano, Yazan Temraz
   * Resources:
     * https://github.com/skitpack/NCAE-CSUSB-2024
+* Competition: 2025 NCAE CyberGames Regionals (Southwest 1 - February 22nd)
+  * Participant(s)/Author(s): Nate Cano
+  * Resources:
+    * https://github.com/CSUSB-CISO/csusb-ncae
 
 ### University of North Florida
 
