@@ -31,13 +31,23 @@ reach out to a member of our staff for other options of disclosure.
   * Participant(s)/Author(s): Ryan Miller, Joseph Shin, Alexander Chacon
   * Resources:
     * https://github.com/RedLeafe/Scripts
-
 * Competition: 2023 NCAE CyberGames Finals (April 22nd)
   * Participant(s)/Author(s): Gerardo Solis
   * Resources:
     * https://github.com/Sol-Gerardo/CPP-NCAE-Cyber-Competition
     * https://github.com/Sol-Gerardo/CPP-NCAE-Cyber-Competition/tree/Bill's-notes
     * https://github.com/Sol-Gerardo/CPP-NCAE-Cyber-Competition/tree/Jerry's-Notes
+
+### California State University, San Bernardino
+
+* Competition: 2025 NCAE CyberGames Regionals (Southwest 1 - February 22nd)
+  * Participant(s)/Author(s): Nate Cano
+  * Resources:
+    * https://github.com/CSUSB-CISO/csusb-ncae
+* Competition: 2024 NCAE CyberGames Regionals (Southwest 2 - March 16th)
+  * Participant(s)/Author(s): Nate Cano, Yazan Temraz
+  * Resources:
+    * https://github.com/skitpack/NCAE-CSUSB-2024
 
 ### Moraine Valley Community College
 
@@ -52,6 +62,13 @@ reach out to a member of our staff for other options of disclosure.
   * Participant(s)/Author(s): Alfred Simpson, Michael Sluka, Daniel Marriello, Noah Jacobson
   * Resources:
     * https://github.com/NJITICC/NCAE_CyberGames_Prep
+
+### Prescott - Embry-Riddle Aeronautical University
+
+* Competition: 2025 NCAE CyberGames Regionals (Southwest 1 - February 22nd)
+  * Participant(s)/Author(s): Undefined
+  * Resources:
+    * https://github.com/Coderdude112/NCAE-scripts
 
 ### Syracuse University
 
@@ -77,8 +94,12 @@ reach out to a member of our staff for other options of disclosure.
 
 ### University of South Florida
 
+* Competition: 2025 NCAE CyberGames Regionals
+  * Participant(s)/Author(s): Undefined
+  * Resources:
+    * https://github.com/USF-Computer-Science-and-Engineering/CH-DC
 * Competition: 2024 NCAE CyberGames Regionals (South East - February 24th)
-  * Participant(s)/Author(s): undefined
+  * Participant(s)/Author(s): Undefined
   * Resources:
     * https://github.com/gerbsec/cyberherd-scripts
 * Competition: 2022 NCAE CyberGames
@@ -111,17 +132,6 @@ reach out to a member of our staff for other options of disclosure.
   * Participants/Authors: Caleb Metz, UWF
   * Resources:
     * https://github.com/TeakKey7/UWF-NCAE-INV24
-
-### California State University, San Bernardino
-
-* Competition: 2024 NCAE CyberGames Regionals (Southwest 2 - March 16th)
-  * Participant(s)/Author(s): Nate Cano, Yazan Temraz
-  * Resources:
-    * https://github.com/skitpack/NCAE-CSUSB-2024
-* Competition: 2025 NCAE CyberGames Regionals (Southwest 1 - February 22nd)
-  * Participant(s)/Author(s): Nate Cano
-  * Resources:
-    * https://github.com/CSUSB-CISO/csusb-ncae
 
 ### University of North Florida
 
