@@ -49,6 +49,13 @@ reach out to a member of our staff for other options of disclosure.
   * Resources:
     * https://github.com/skitpack/NCAE-CSUSB-2024
 
+### Illinois State University
+
+* Competition: 2025 NCAE CyberGames Regionals (Midwest 2 - March 1st)
+  * Participant(s)/Author(s): Nick Sickman
+  * Resources:
+    * https://github.com/Sickman63/NCAE-prep
+
 ### Moraine Valley Community College
 
 * Competition: 2024 NCAE CyberGames Regionals (Midwest 2 - March 2nd)
