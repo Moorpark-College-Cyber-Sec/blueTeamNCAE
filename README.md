@@ -123,6 +123,10 @@ reach out to a member of our staff for other options of disclosure.
 
 ### University of Florida
 
+* Competition: 2025 NCAE CyberGames Regionals (Southeast 2 - March 8th)
+  * Participants/Authors: University of Florida
+  * Resources:
+    * https://github.com/pyukey/blue/tree/main
 * Competition: 2024 NCAE CyberGames Regionals (Southeast 2 - March 9th)
   * Participants/Authors: Team15 - University of Florida
   * Resources:
