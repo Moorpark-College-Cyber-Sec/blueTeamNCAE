@@ -30,7 +30,7 @@ reach out to a member of our staff for other options of disclosure.
 * Competition: 2025 NCAE CyberGames Regionals (Northwest2 - March 8th)
   * Resources:
     * https://github.com/spaggy-s/backup-scripts
-    
+
 ### California State Polytechnic University, Pomona
 
 * Competition: 2024 NCAE CyberGames Regionals (West Overflow - March 23rd)
