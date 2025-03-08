@@ -28,6 +28,7 @@ reach out to a member of our staff for other options of disclosure.
 ### Brigham Young University
 
 * Competition: 2025 NCAE CyberGames Regionals (Northwest2 - March 8th)
+  * Participant(s)/Author(s): Undefined
   * Resources:
     * https://github.com/spaggy-s/backup-scripts
 
