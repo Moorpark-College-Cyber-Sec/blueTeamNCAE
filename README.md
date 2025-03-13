@@ -93,6 +93,10 @@ reach out to a member of our staff for other options of disclosure.
 
 ### Western Governor's University
 
+* Competition: 2025 NCAE CyberGames Southwest 2 (March 15th)
+  * Participant(s)/Author(s): Undefined
+  * Resources:
+    * https://github.com/WGU-NCAE-2025
 * Competition: 2023 NCAE CyberGames Northwest 2 (March 25th)
   * Participant(s)/Author(s): Undefined
   * Resources:
