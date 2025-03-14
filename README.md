@@ -25,6 +25,13 @@ reach out to a member of our staff for other options of disclosure.
 
 ## Current Contributions
 
+### Boston University
+
+* Competition: 2025 NCAE CyberGames Regionals (East Overflow - March 16th)
+  * Participant(s)/Author(s): Undefined
+  * Resources:
+    * https://github.com/kylevandoremalen/BU-NCAE
+
 ### Brigham Young University
 
 * Competition: 2025 NCAE CyberGames Regionals (Northwest2 - March 8th)
