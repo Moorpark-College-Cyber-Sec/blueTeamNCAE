@@ -84,6 +84,13 @@ reach out to a member of our staff for other options of disclosure.
   * Resources:
     * https://github.com/Coderdude112/NCAE-scripts
 
+### San Jose State University
+
+* Competition: 2025 NCAE CyberGames Regionals (Southwest 2 - March 15th)
+  * Participant(s)/Author(s): Undefined
+  * Resources:
+    * https://github.com/nmhp16/NCAE_Team21
+
 ### Syracuse University
 
 * Competition: 2023 NCAE CyberGames Northeast 2 (March 11th)
@@ -98,6 +105,7 @@ reach out to a member of our staff for other options of disclosure.
   * Resources:
     * https://github.com/WGU-NCAE-2025
     * https://github.com/NickFDI/competitionscripts
+    * https://github.com/webpro255/CyberGames-Team2-Files
 * Competition: 2023 NCAE CyberGames Northwest 2 (March 25th)
   * Participant(s)/Author(s): Undefined
   * Resources:
