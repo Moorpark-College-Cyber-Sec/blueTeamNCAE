@@ -164,6 +164,20 @@ reach out to a member of our staff for other options of disclosure.
   * Resources:
     * https://github.com/ufsitblue/ufsitblue.github.io
 
+### University of Hawaii - West Oahu
+
+* Competition: 2025 NCAE CyberGames Regionals (Southwest 2 - March 15th)
+  * Participants/Authors: Undefined
+  * Resources:
+    * https://github.com/Alphabaddie420xx/UHWO-NCAE-RESOURCES
+
+### University of Maryland, Baltimore County
+
+* Competition: 2025 NCAE CyberGames Regionals (Northeast 2 - March 15th)
+  * Participants/Authors: Undefined
+  * Resources:
+    * https://github.com/MZBCodes/NCAE-CyberGames
+
 ### University of West Florida
 
 * Competition: 2024 NCAE CyberGames Invitational
