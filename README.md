@@ -63,6 +63,13 @@ reach out to a member of our staff for other options of disclosure.
   * Resources:
     * https://github.com/skitpack/NCAE-CSUSB-2024
 
+### Cedarville University
+
+* Competition: 2025 NCAE CyberGames Invitational (April 12th)
+  * Participant(s)/Author(s): Undefined
+  * Resources:
+    * https://github.com/CedarvilleCyber/Cyber-Games
+
 ### Illinois State University
 
 * Competition: 2025 NCAE CyberGames Regionals (Midwest 2 - March 1st)
