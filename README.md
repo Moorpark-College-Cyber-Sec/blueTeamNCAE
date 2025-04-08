@@ -198,3 +198,10 @@ reach out to a member of our staff for other options of disclosure.
   * Participant(s)/Author(s): Edgar Quinones
   * Resources:
     * https://gitlab.com/unfncae1/UNF-NCAE-Resources
+
+### Xavier University
+
+* Competition: 2024 NCAE CyberGames Invitational
+  * Participants/Authors: Undefined
+  * Resources:
+    * https://github.com/Jacksona35/Invitational-Scripts
