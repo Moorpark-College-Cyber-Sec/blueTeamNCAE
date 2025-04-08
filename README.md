@@ -201,7 +201,7 @@ reach out to a member of our staff for other options of disclosure.
 
 ### Xavier University
 
-* Competition: 2024 NCAE CyberGames Invitational
+* Competition: 2025 NCAE CyberGames Invitational (April 12th)
   * Participants/Authors: Undefined
   * Resources:
     * https://github.com/Jacksona35/Invitational-Scripts
