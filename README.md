@@ -154,6 +154,10 @@ reach out to a member of our staff for other options of disclosure.
   * Participant(s)/Author(s): Undefined
   * Resources:
     * https://github.com/orgs/HackUCF/repositories
+* Competition: 2025 NCAE CyberGames Invitational (April 12th)
+  * Participants/Authors: Undefined
+  * Resources:
+    * https://github.com/wait-im-goated-eacn/goatmilk
 
 ### University of Florida
 
